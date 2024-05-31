@@ -1,1 +1,1 @@
-# SE-Extended Official Wiki
+# SE Extended Official Wiki
