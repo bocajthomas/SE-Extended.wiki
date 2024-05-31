@@ -25,5 +25,5 @@ You can view all the changes to SE-Extended [here](https://github.com/bocajthoma
 ## Features Explained
 More detailed feature explanations are provided [here](https://github.com/bocajthomas/SnapEnhance/blob/wiki-v2/pages/FeaturesExplained.md).
 
-# FAQ 
+## FAQ 
 A full list of frequently asked questions are provided [here](https://github.com/bocajthomas/SE-Extended/blob/wiki-v2/pages/faq.md)
