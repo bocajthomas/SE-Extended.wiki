@@ -1,7 +1,7 @@
 # FAQ
 
 **1. Some Snapchat+ Features Don't Work**
-- Unfortunately, this is due to some features being server-sided
+- Unfortunately, this is due to some features being server-sided. 
 
 **2. I Have A Feature Request**
 - Open a Feature Request [here](https://github.com/bocajthomas/SE-Extended/issues/new?assignees=&labels=enhancement&projects=&template=feature_suggestion.yml&title=...).
