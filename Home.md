@@ -17,7 +17,7 @@ SE Extended is organized into different tabs to manage various functionalities:
 * **Scripts:** This tab allows you to manage scripts. (TODO: more info)
 
 ## Installation Guides
-Various Installation Guides are provided [here](https://github.com/bocajthomas/SnapEnhance/blob/wiki-v2/pages/InstallationGuide.md).
+Various Installation Guides are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/Installation-Guide).
 
 ## Changelogs
 You can view all the changes to SE-Extended [here](https://github.com/bocajthomas/SnapEnhance/blob/wiki-v2/pages/Changelogs.md)
