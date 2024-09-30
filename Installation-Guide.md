@@ -1,210 +1,56 @@
-Work in progress!
-# Root
-### What's Needed?
-- Rooted Using `Magisk` Or `KernelSU`<br/>
-- `LSPosed` Installed And Fully Functional<br/>
+# Rooted Devices
+### Requrements
+- Rooted Using [Magisk](https://github.com/topjohnwu/Magisk) Or [KernelSU](https://github.com/tiann/KernelSU).
+- [LSPosed](https://github.com/LSPosed/LSPosed) installed and fully functional.
+- An `arm64-v8a` or `armeabi-v7a` device.
 
 ### Installation Guide
-  1. Turn on the module in `LSPosed` and make sure `Snapchat` is in scope
-  2. Force Stop `Snapchat`
+1. Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI)  channel on telegram
+2. Turn on the module in LSPosed and make sure Snapchat is in scope.
+3. Force Stop Snapchat.
 
-# Unrooted / Non-Root 
-## Links
-[LSPatch](https://github.com/LSPosed/LSPatch), [Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api), [SAI](https://github.com/Aefyr/SAI/releases/tag/4.5), [Snapchat(Google play)](https://play.google.com/store/apps/details?id=com.snapchat.android)
 
-## LSPatch + SAI (Recommended)
-### What's Needed?
-  Please Install The Following.
-  - `SE Extended`
-  - `LSPatch` (V0.6)
-  - `SAI`
-  - `Snapchat` (From Google Play)
+# Unrooted Devices
+### Installation Guide
+1. Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
+2. Install The Snapchat PrePatch APK from ether the [PrePatch Repository](https://github.com/SE-Extended/PrePatch/releases) or our [PrePatch](https://t.me/SE_Extended_PrePatch) channel on telegram
+<details closed>
+  <summary> Alternative: Manual Patching</summary>
 
-### LSPatch Patching Guide
-  1. Open "LSPatch" (It Should Say Shizuku Is Not Running This Is Fine)
-  2. Press The "Manage" Tab
-  3. Press The "Plus" Icon 
-  4. Press "Select An Installed App"
-  5. Find Snapchat (You Can Do This By Search Or Scrolling) 
-  6. Press Snapchat 
-  7. Press "Integrated"
-  8. Press "Embed Modules"
-  9. Press "Select apk(s) From Storage"
-  10. Find "SE Extended" You Just Download 
-  11. Press "Start Patch"
-  12. Wait For "LSPatch" To Patch Snapchat
-  13. Now Follow "SAI Installation Guide" 
+### Requirements
+- Install The latest debug Manager APK from [JingMatrix/LSPatch](https://github.com/JingMatrix/LSPatch/actions)
+- Download The latest Stable [Snapchat APK](https://www.apkmirror.com/apk/snap-inc/snapchat/)
+- Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
 
-### SAI Installation Guide
-  1. Open "SAI" 
-  2. Press "Install Apks"
-  3. Press "System File Picker"
-  4. Select all 4 apks That Have Just Been Patched 
-  5. Press "Install"
-  6. Now Follow "SE Extended Setup Guide"
+### LSPatch Setup Guide
+1. Open `LSPatch`
+2. Press The `Manage` Tab
+3. Press The `+` Button
+4. You should now see a popup saying `Select storage directory`
+5. Press `OK`
+6. Go to your root directory
+8. Make a folder called `Patched Apks`
+9. Go into the folder called `Patched Apks`
+10. Press `USE THIS FOLDER`
+11. Press `ALLOW`
 
-### SE Extended Setup Guide
-  1. Open SE Extended 
-  2. Set Your Language (If Supported)
-  3. Press ">"
-  4. Allow All Requests 
-  5. Press "Select Folder"
-  6. Create A Folder For SE Extended (This Will Allow SE Extended To Read And Write)
-  7. Press ">"
-  8. Press "Generate"
-  9. Wait For It To Map 
-  10. Press "Ok"
-  11. Press "Tick"
+You are now all set up and ready to start patching.
 
-## LSPatch + Shizuku
-### What's Needed?
-  Please Install The Following.
-  - `SE Extended`
-  - `LSPatch` (V0.6)
-  - `Shizuku`
-  - `Snapchat` (From Google Play)
-
-### Shizuku Setup Guide
-  1. Open "Shizuku"
-  2. Press "Pairing"
-  3. Find And Press "Developer Options"
-  4. Find And Press "Wireless Debugging"
-  5. Toggle On "Wireless Debugging" 
-  6. Press "Pair Device With Pairing Code"
-  7. You Should Get A Notification Saying "Pairing Code Found"
-  8. Type The "Pairing Code" Into The Notification
-  9. You Now Should Get A Notification Saying "Pairing Successful"
- 10. Open "Shizuku" Again 
- 11. Press "Start" 
- 12. It Now Should Say "Shizuku Is Running"
- 13. Go To Homepage 
- 14. Press "Authorised Applications"
- 15. Toggle On "LSPatch"
- 16. Now Follow "LSPatch Patching Guide"
-
-### LSPatch Patching Guide
-  1. Open "LSPatch" (It Should Say Shizuku Is Running)
-  2. Press The "Manage" Tab
-  3. Press The "Plus" Icon 
-  4. Press "Select An Installed App"
-  5. Find Snapchat (You Can Do This By Search Or Scrolling)
-  6. Press Snapchat 
-  7. Press "Intergrated"
-  8. Press "Embed Modules"
-  9. Press "Select apk(s) From Storage"
-  10. Find "SE Extended" You Just Download 
-  11. Press "Start Patch"
-  12. Wait For "LSPatch" To Patch Snapchat
-  13. Press "Install" 
-  14. It Will Say "Due To Different Signatures You Need To Uninstall The Original App Before Installing The Patched One. Make Sure You Have Backup Personal Data"
-  15. Press "Ok" (It Should Now Uninstall The Non Patched Snapchat And Install The Patched Snapchat.)
-  16. Now Follow "SE Extended Setup Guide"
-
-### SE Extended Setup Guide
-  1. Open SE Extended 
-  2. Set Your Language (If Supported)
-  3. Press ">"
-  4. Allow All Requests 
-  5. Press "Select Folder"
-  6. Create A Folder For SE Extended (This Will Allow SE Extended To Read And Write)
-  7. Press ">"
-  8. Press "Generate"
-  9. Wait For It To Map 
-  10. Press "Ok"
-  11. Press "Tick"
- 
-## GrapheneOS (Maybe Out Of Date) 
-### Please Note:
- - Tested On The Pixel 5,7 Pro,8<br/>
- - May Not Work On All Pixel Devices!!
-
-### What's Needed
-  Please Install The Following.
-  - `SE Extended`
-  - `LSPatch` (V0.6)
-  - `Shizuku`
-  - `Snapchat` (From Google Play)
-  - `LuckyPatcher`
-  - `FilesApp` (Prefered)
-
-### Settings Setup
-  1. Find " LSPatch " In Settings
-  2. Enable The " Exploit Protection Compatability Mode " Setting
-  3. Now Follow " Shizuku Setup Guide "
-
-### Shizuku Setup Guide
-  1. Open "Shizuku"
-  2. Press "Pairing"
-  3. Find And Press "Developer Options"
-  4. Find And Press "Wireless Debugging"
-  5. Toggle On "Wireless Debugging" 
-  6. Press "Pair Device With Pairing Code"
-  7. You Should Get A Notification Saying "Pairing Code Found"
-  8. Type The "Pairing Code" Into The Notification
-  9. You Now Should Get A Notification Saying "Pairing Successful"
- 10. Open "Shizuku" Again 
- 11. Press "Start" 
- 12. It Now Should Say "Shizuku Is Running"
- 13. Go To Homepage 
- 14. Press "Authorised Applications"
- 15. Toggle On "LSPatch"
- 16. Now Follow "LuckyPatcher Patching Guide"
-
-### LuckyPatcher Patching Guide
-  1. Open  "Lucky Patcher"
-  2. Find  "Snapchat"
-  3. Press "Menu of Patches" 
-  4. Press "APK Without License Verification"
-  5. Disable All Selected Options
-  6. Press Only "Signature Verification Killer"
-  7. Press "Rebuild The App"
-  8. DO NOT INSTALL THE APP
-  9. Now Follow "Files Guide"
- 
-### Files Guide
-  1. Open Your Prefered Files App
-  2. Navigate to the "~/Android/data/" directory 
-  3. Look For Your Lucky Patcher Folder, This Should Be ru. random string.random string
-  4. In The Lucky Patcher Folder Open "files/LuckyPatcher/Modified/Snapchat"
-  5. Copy The "Snapchat.Apk"
-  6. Paste The "Snapchat.Apk" To Downloads
-  7. Now Follow "LSPatch Patching Guide"
-
-### LSPatch Patching Guide
-  1. Open "LSPatch"
-  2. Press "Manage" Tab
-  3. Press "Plus" icon
-  4. Press "Select apk(s) from storage" 
-  5. Find The Modified Apk
-  6. Press "Local"
-  7. Scroll Down 
-  8. Press "Signature Bypass"
-  9. Press "lv0: Off"
-  10. Press "Start Patch"
-  11. Wait For "LSPatch" To Patch "Snapchat"
-  12. Press "Install" 
-  13. It Will Say "Due To Different Signatures You Need To Uninstall The Original App Before Installing The Patched One. Make Sure You Have Backup Personal Data"
-  14. Press "Ok" 
-  15. Wait For LSPatch To Install Snapchat
-  16. Open "Snapchat"
-  17. Log In Into "Snapchat" 
-  18. Open LSPatch 
-  16. Press "Manage" Tab
-  17. Press "Snapchat" 
-  18. Press "Module"
-  19. Press "SE Extended" SE Extended Needs To Be Installed For This 
-  20. Open "Snapchat" 
-  21. Now Follow "SE Extended Setup Guide"
-
-### SE Extended Setup Guide
-  1. Open SE Extended
-  2. Set Your Language (If Supported)
-  3. Press ">"
-  4. Allow All Requests 
-  5. Press "Select Folder"
-  6. Create A Folder For SE Extended (This Will Allow SE Extended To Read And Write)
-  7. Press ">"
-  8. Press "Generate"
-  9. Wait For It To Map 
-  10. Press "Ok"
-  11. Press "Tick"
+### Patching Guide
+1. Open `LSPatch` (It Should Say Shizuku Is Not Running This Is Fine)
+2. Press the `Manage` tab
+3. Press the `+` button
+4. Press the `Select apk(s) from storage` option
+5. Find the `Snapchat.apk (com.snapchat.android...)` file in your downloads folder.
+6. You should now see `New Patch`  
+7. Press the `Integrated` option
+8. Press `Embed Modules`
+9. Press the `Select an installed app` option
+10. Find and press `SE Extended`
+11. Press the bigger `✓` button
+12. Press `Start Patch`
+13. Once `LSPatch` has patched snachat, Open your main files app
+14. Go into the folder named `Patched Apks`
+15. Press the newly patched snapchat Apk file
+16. Press `Install`
+</details>
