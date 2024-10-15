@@ -13,4 +13,6 @@
 - Unfortunately No, We all have personal lives, If you have a question message the [Telegram Group](https://t.me/SE_Extended_Discussions).
 
 **5. I have a bug / Issue**
-- Open an issue [here](https://github.com/bocajthomas/SE-Extended/issues/new?assignees=&labels=bug&projects=&template=bug_report.yml&title=...).
+- Check the [Troubleshooting Guide]()
+>[!note]
+>if there's no fixes in the guide,  Message the telegram group or open an issue [here]().
