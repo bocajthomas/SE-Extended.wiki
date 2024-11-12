@@ -19,7 +19,7 @@
 
 ### Requirements
 - Install The latest debug Manager APK from [JingMatrix/LSPatch](https://github.com/JingMatrix/LSPatch/actions)
-- Download The latest Stable [Snapchat APK](https://www.apkmirror.com/apk/snap-inc/snapchat/)
+- Download [Snapchat v12.81.0.44](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-81-0-44-release/snapchat-12-81-0-44-2-android-apk-download/)
 - Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
 
 ### LSPatch Setup Guide
@@ -49,7 +49,7 @@ You are now all set up and ready to start patching.
 10. Find and press `SE Extended`
 11. Press the bigger `✓` button
 12. Press `Start Patch`
-13. Once `LSPatch` has patched snachat, Open your main files app
+13. Once `LSPatch` has patched snapchat, Open your main files app
 14. Go into the folder named `Patched Apks`
 15. Press the newly patched snapchat Apk file
 16. Press `Install`
