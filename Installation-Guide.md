@@ -1,3 +1,6 @@
+> [!Warning]
+> Installation guide is outdated, see [README](https://github.com/bocajthomas/SE-Extended/blob/9000ea7f9d09cc882d8323976f5c2017de1539bc/README.md?plain=1#L209C13-L209C15) for more info. 
+
 # Rooted Devices
 ### Requrements
 - Rooted Using [Magisk](https://github.com/topjohnwu/Magisk) Or [KernelSU](https://github.com/tiann/KernelSU).
