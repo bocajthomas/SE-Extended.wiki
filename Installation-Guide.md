@@ -27,37 +27,37 @@
 
 5.  **Download Snapchat v12.33.1.19 APK:** [Link](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/snapchat-12-33-1-19-2-android-apk-download/) **DO NOT INSTALL IT YET.**
 
-6.  **Check your device's architecture (ARMv8 or ARMv7):** Download "Inware" from the [Play Store](https://play.google.com/store/apps/details?id=com.evo.inware). Open it, go to the "Hardware" tab, and check "Supported ABIs." If it shows `ARMv8` (or both), download the ARMv8 version in the next step. If it only shows `ARMv7`, download the ARMv7 version.
+6.  **Download SE-Extended APK:** [here](https://t.me/SE_Extended_Discussions/12/32287). After downloading, click on the three dots(beside the file) and click Save to Downloads. **DO NOT INSTALL IT YET.**
 
-7.  **Download SE-Extended APK:** Get the correct ARMv8 or ARMv7 ZIP file [here](https://nightly.link/bocajthomas/SE-Extended/actions/runs/13379459049). Extract the APK. **DO NOT INSTALL IT YET.**
+7.  Open Lspatch. You should see "Shizuku service connected" on the home screen.
 
-8.  Open Lspatch. You should see "Shizuku service connected" on the home screen.
+8.  Go to "Manage Apps" (the apps icon) in Lspatch.
 
-9.  Go to "Manage Apps" (the apps icon) in Lspatch.
+9. Tap the Plus (+) icon.
 
-10. Tap the Plus (+) icon.
+10. Choose where to save your patched APK.
 
-11. Choose where to save your patched APK.
+11. A "New Patch..." dialog will appear. Select "Patch APK(s) from Storage."
 
-12. A "New Patch..." dialog will appear. Select "Patch APK(s) from Storage."
+12. Choose the Snapchat `v12.33.1.19` APK you downloaded earlier.
 
-13. Choose the Snapchat `v12.33.1.19` APK you downloaded earlier.
+13. Select "Integrated mode."
 
-14. Select "Integrated mode."
+14. Choose "embed modules" and select the SE-Extended APK(Located in Downloads>Telegram).
 
-15. Choose "embed modules" and select the SE-Extended APK.
+15. Tap "Start patch."
 
-16. Tap "Start patch."
+16. Install the Snapchat APK when prompted. **DO NOT OPEN IT YET.**
 
-17. Install the Snapchat APK when prompted. **DO NOT OPEN IT YET.**
+17. Install the SE-Extended APK(Located in Downloads>Telegram).
 
-18. Install the SE-Extended APK.
+18. Open SE-Extended and set it up.
 
-19. Open SE-Extended and set it up.
+19. During setup, select "I don't want to use this solution" (refer to Last point of Important Info).
 
-20. During setup, select "I don't want to use this solution" (refer to Last point of Important Info).
+20. After setup, click on the Settings Menu on the top right corner and scroll down and enable "Disable Security Features".
 
-21. After setup, open Snapchat and try to log in.
+21. Now, open Snapchat and try to log in.
 
 22. **Login Error Fix (If needed):** If you see "Your account has been temporarily disabled...", do this exactly:
 
@@ -84,13 +84,14 @@
 2.  **Flash Zygisk Next (or enable Zygisk in Magisk) and reboot:** [Link](https://github.com/Dr-TSNG/ZygiskNext/releases/)
 3.  **Flash this Lsposed module in your root app (Magisk, KSU, etc.) and reboot:** [Link](https://github.com/JingMatrix/LSPosed/releases/)
 4.  **Download and install Snapchat APK:** [Link](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/snapchat-12-33-1-19-2-android-apk-download/) **DO NOT OPEN IT YET.**
-5.  **Download SE-Extended APK:** Get the correct ARMv8 or ARMv7 ZIP file (refer to Non-Rooted Guide Step 6 to check your architecture) from this [link](https://nightly.link/bocajthomas/SE-Extended/actions/runs/13379459049). Extract the APK and install it. **DO NOT OPEN IT YET.**
+5.  **Download SE-Extended APK:** [here](https://t.me/SE_Extended_Discussions/12/32287). After downloading, install it. **DO NOT OPEN IT YET.**
 6.  Go to Lsposed and enable SE-Extended.
 7.  Restart your phone.
 8.  After restarting, open SE-Extended and set it up.
 9.  During setup, select "I don't want to use this solution" (refer to Last point of Important Info).
-10. After setup, open Snapchat and try to log in.
-11. **Login Error Fix:** If you see "Your account has been temporarily disabled...", follow Step 22 from the Non-Rooted Guide to fix it.
+10. After setup, click on the Settings Menu on the top right corner and scroll down and enable "Disable Security Features".
+11. Now, open Snapchat and try to log in.
+12. **Login Error Fix:** If you see "Your account has been temporarily disabled...", follow Step 22 from the Non-Rooted Guide to fix it.
 
 -----
 
