@@ -5,11 +5,7 @@
 ## 1\. Important Info to Know (Read First\!)
 
   * **Follow this guide exactly.** Don't skip any steps.
-  * **Precaution:** ⚠️ **DO NOT ADD/ACCEPT ANY FRIENDS THROUGH THE APP** once you have SE-Extended installed and set up with Snapchat. Adding friends through the Snapchat app may result in a ban as per several reports. A workaround: Open Snapchat web on your browser and then click on the three dots menu on the top right corner and select "Desktop Site". Now login and add friends **only through the web**.
-  * If you want to create a new account, create it on stock Snapchat (Play Store version) and then login with it on the patched version.
   * **Snapchat v12.33.1.19:** Newer Snapchat versions have security features that can lead to bans with SE-Extended. We'll use `v12.33.1.19` in this guide.
-  * **Snap Integrity Fix (SIF):** A bypass for newer Snapchat security exists but is still in testing and not yet publicly released.
-
 
 -----
 
@@ -114,8 +110,6 @@
 5.  Extract the ZIP file and install (update) the APK.
 6.  Open SE-Extended and let it regenerate mappings.
 7.  You're updated\! Repeat this process for future updates.
-
-
-Enjoy using SE-Extended :)\!
+\!
 
 -----
