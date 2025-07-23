@@ -7,25 +7,19 @@ SE Extended is fork from the original SnapEnhance app that improves your Snapcha
 SE Extended works by using `LSPosed` (Root), `LSPatch` (Non-Root)
 
 ## What are the different Tabs in SE-Extended?
-
 SE Extended is organized into different tabs to manage various functionalities:
 
-* **Home:** This tab provides an overview of SE Extended and allows you to manage its settings and the `Quick Actions`
-
-* **Features:** Here you can enable or disable the various enhancements SE Extended offers, E.g. `Bypass Screenshot Detection`,`Message Indicators`.
-
-* **Tasks:** This section helps you manage your downloaded snaps, stories or voice notes (if the feature is enabled).
-
-* **Social:** Manage your friends and groups within the SE Extended interface (if applicable).
-
-* **Scripts:** This tab allows you to manage scripts created by others or you. 
-More Information can be found [here](https://github.com/SE-Extended/Scripts)
+* **Home:** This tab provides an overview of SE Extended and allows you to manage its settings and the `Quick Actions` <br>
+* **Features:** Here you can enable or disable the various enhancements SE Extended offers, E.g. `Bypass Screenshot Detection`,`Message Indicators`. <br>
+* **Tasks:** This section helps you manage your downloaded snaps, stories or voice notes (if the feature is enabled). <br>
+* **Social:** Manage your friends and groups within the SE Extended interface (if applicable). <br>
+* **Scripts:** This tab allows you to manage scripts created by others or you. <br>
 
 ## Installation Guides
 Various Installation Guides are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/Installation-Guide).
 
-## Features Explained
-More detailed feature explanations are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/FeaturesExplained.md).
+## Changes Compared to SnapEnhance
+More detailed explanation of changes are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/Changes-Compared-to-SnapEnhance).
 
 ## FAQ 
 A full list of frequently asked questions are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/FAQ)
