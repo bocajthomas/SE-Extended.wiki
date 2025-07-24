@@ -5,8 +5,8 @@ This fork introduces several new features, UI & UX improvements, and enhancement
 Below is a summary of each feature addition and its purpose:
 
 ### 1. Logging Options | Disappearing Rate
-**Description:** Sets the disappearing rate of logging toasts. <br>  
-**Purpose:** Allows you to control how quickly logging toasts disappear—choose between fast or slow disappearance. <br>
+**Description:** Sets the disappearing rate of logging toasts.                                              
+**Purpose:** Allows you to control how quickly logging toasts disappear choose between 100ms or 3000ms.
 
 ### 2. Custom Theming | Reintroduced Feature
 **Description:** Customize Snapchat's colors. This feature was re-added since I was the original developer (with rhunk later improving the UI). <br>
@@ -56,6 +56,7 @@ Example:
 // note: This is an example of important information about the script
 // notice: unstable, ban_risk, internal_behavior
 // changelogUrl: https://raw.githubusercontent.com/SE-Extended/blob/main/example-changelog.md
+// howToUseUrl: https://raw.githubusercontent.com/SE-Extended/blob/main/example-howtouse.md
 // ==/SE_module==
 ```
 ---
