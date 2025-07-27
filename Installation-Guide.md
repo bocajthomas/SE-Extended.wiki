@@ -80,7 +80,7 @@
 2.  **Flash Zygisk Next (or enable Zygisk in Magisk) and reboot:** [Link](https://github.com/Dr-TSNG/ZygiskNext/releases/)
 3.  **Flash this Lsposed module in your root app (Magisk, KSU, etc.) and reboot:** [Link](https://github.com/JingMatrix/LSPosed/releases/)
 4.  **Download and install Snapchat APK:** [Link](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/snapchat-12-33-1-19-2-android-apk-download/) **DO NOT OPEN IT YET.**
-5.  **Download SE-Extended APK:** [here](https://t.me/SE_Extended_Discussions/12/32287). After downloading, install it. **DO NOT OPEN IT YET.**
+5.  **Download SE-Extended APK:** [here](https://nightly.link/bocajthomas/SE-Extended/actions/runs/16474569920). After downloading, install it. **DO NOT OPEN IT YET.**
 6.  Go to Lsposed and enable SE-Extended.
 7.  Restart your phone.
 8.  After restarting, open SE-Extended and set it up.
