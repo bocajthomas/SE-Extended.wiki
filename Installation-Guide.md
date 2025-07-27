@@ -23,7 +23,7 @@
 
 5.  **Download Snapchat v12.33.1.19 APK:** [Link](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/snapchat-12-33-1-19-2-android-apk-download/) **DO NOT INSTALL IT YET.**
 
-6.  **Download SE-Extended APK:** [here](https://t.me/SE_Extended_Discussions/12/32287). After downloading, click on the three dots(beside the file) and click Save to Downloads. **DO NOT INSTALL IT YET.**
+6.  **Download SE-Extended APK:** [here](https://nightly.link/bocajthomas/SE-Extended/actions/runs/16474569920). After downloading, click on the three dots(beside the file) and click Save to Downloads. **DO NOT INSTALL IT YET.**
 
 7.  Open Lspatch. You should see "Shizuku service connected" on the home screen.
 
