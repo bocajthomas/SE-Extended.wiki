@@ -24,6 +24,10 @@ Below is a summary of each feature addition and its purpose:
 **Description:** New Components to hide `hide_chat_camera_button`, `hide_chat_gallery_button`, `hide_snap_create_group_buttons`, `hide_explorer_token_button`, Provided by [ΞTΞRNAL](https://github.com/particle-box) via a pull request [#106](https://github.com/bocajthomas/SE-Extended/pull/106). <br>
 **Purpose:** More components to customize <br>
 
+### 6. Disable Settings Menu
+**Description:** Disable the feature menu in snapchat  <br>
+**Purpose:** This feature allows you to disable the feature menu when clicking on the top bar within snapchat.
+
 ## UI & UX Changes
 Below are the UI & UX changes made to SE Extended and their reasons:
 
@@ -51,7 +55,7 @@ Below are new additions to the scripting engine:
 
 Example:
 
-```js
+```
 // ==SE_module==
 // note: This is an example of important information about the script
 // notice: unstable, ban_risk, internal_behavior
