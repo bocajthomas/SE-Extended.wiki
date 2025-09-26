@@ -23,3 +23,6 @@ More detailed explanation of changes are provided [here](https://github.com/boca
 
 ## FAQ 
 A full list of frequently asked questions are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/FAQ)
+
+## Scripting Documentation
+The SE Extended Scripting Documentation can be found [here](https://github.com/bocajthomas/SE-Extended/wiki/Scripting-Documentation) 
