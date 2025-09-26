@@ -43,26 +43,7 @@ Below are the UI & UX changes made to SE Extended and their reasons:
 **What Changed:** Script cards now shows the `author`, `version` as well as new additions `note` and `notice` <br>
 **Reason:** Provide users with a richer, more immediate understanding of the card's content at a glance <br>
 
-## Scripts
-
-Below are new additions to the scripting engine:
-
-### New Script Header Fields
-- `note`: Share important information about the script that users should know.
-- `notice`: Adds warnings about script behavior. Currently supports `unstable`, `ban_risk`, and `internal_behavior`.
-- `changelogUrl`: Share a script's changelog using a file URL. The `View Changelog` option is accessible via script actions.
-- `howToUseUrl`: Share a how to use guideline using a file URL. The `How To Use` option is accessible via script actions.
-
-Example:
-
-```
-// ==SE_module==
-// note: This is an example of important information about the script
-// notice: unstable, ban_risk, internal_behavior
-// changelogUrl: https://raw.githubusercontent.com/SE-Extended/blob/main/example-changelog.md
-// howToUseUrl: https://raw.githubusercontent.com/SE-Extended/blob/main/example-howtouse.md
-// ==/SE_module==
-```
----
+## Scripts 
+The SE Extended Scripting Documentation can be found [here](https://github.com/bocajthomas/SE-Extended/wiki/Scripting-Documentation)
 
 For more details, join [t.me/SE_Extended_Discussions](https://t.me/SE_Extended_Discussions)
