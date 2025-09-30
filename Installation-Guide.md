@@ -19,8 +19,9 @@
 1. Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
 2. Install The Snapchat PrePatch APK from ether the [PrePatch Repository](https://github.com/SE-Extended/PrePatch/releases) or our [PrePatch](https://t.me/SE_Extended_PrePatch) channel on telegram
 3. Open SE Extended & Go to settings via the home page
-4. Turn on `Test Mode` (ONLY for v12.33.1.19 or below, enabling this on versions higher will cause bans) 
+4. Turn on `Test Mode` found in settings then debug (ONLY for v12.33.1.19 or below, enabling this on versions higher will cause Temp locks & Bans)
 5. Login into Snapchat
+6. After login you MUST disable Test Mode.
 
 <details closed>
   <summary> Alternative: Manual Patching</summary>
