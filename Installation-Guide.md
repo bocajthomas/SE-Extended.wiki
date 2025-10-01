@@ -1,5 +1,6 @@
 > [!Warning]
-> Its recommended you use snapchat [v12.33.1.19](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/) or below 
+> Its recommended you use snapchat [v12.33.1.19](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/) or below <br>
+> Do **NOT** login until you have followed the `Login Guide (Anti Detection)`
 
 # Rooted Devices
 ## Requirements
@@ -15,25 +16,15 @@
 5. Force Stop Snapchat.
 
 # Unrooted Devices
-### Installation Guide
-1. Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
-2. Install The Snapchat PrePatch APK from ether the [PrePatch Repository](https://github.com/SE-Extended/PrePatch/releases) or our [PrePatch](https://t.me/SE_Extended_PrePatch) channel on telegram
-3. Open SE Extended & Go to settings via the home page
-4. Turn on `Test Mode` found in settings then debug (ONLY for v12.33.1.19 or below, enabling this on versions higher will cause Temp locks & Bans)
-5. Login into Snapchat
-6. After login you MUST disable Test Mode.
+## Requirements
+- Download the NPatch release from [7723mod/NPatch](https://github.com/7723mod/NPatch/actions/runs/17649643761) then unzip & install the release apk (Thanks to [t.me/Hry_pvt](https://t.me/Hry_pvt) for APK Version)
+- Download Snapchat [v12.33.1.19](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/) or below 
+- Download & Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
 
-<details closed>
-  <summary> Alternative: Manual Patching</summary>
-
-### Requirements
-- Install The latest debug Manager APK from [JingMatrix/LSPatch](https://github.com/JingMatrix/LSPatch/actions)
-- Download [v12.33.1.19](https://www.apkmirror.com/apk/snap-inc/snapchat/snapchat-12-33-1-19-release/) or below 
-- Install the SE Extended APK from either the [Actions](https://github.com/bocajthomas/SE-Extended/actions/workflows/debug.yml) or our [CI Builds](https://t.me/SE_Extended_CI) channel on telegram
-
-### LSPatch Setup Guide
-1. Open `LSPatch`
-2. Press The `Manage` Tab
+## Installation Guide
+### NPatch Setup Guide
+1. Open `NPatch`
+2. Press The `Manage` page
 3. Press The `+` Button
 4. You should now see a popup saying `Select storage directory`
 5. Press `OK`
@@ -43,23 +34,35 @@
 10. Press `USE THIS FOLDER`
 11. Press `ALLOW`
 
-You are now all set up and ready to start patching.
-
-### Patching Guide
-1. Open `LSPatch` (It Should Say Shizuku Is Not Running This Is Fine)
+### Patching Guide (Local Mode ONLY)
+1. Open `NPatch` (It Should Say Shizuku Is Not Running This Is Fine)
 2. Press the `Manage` tab
 3. Press the `+` button
 4. Press the `Select apk(s) from storage` option
 5. Find the `Snapchat.apk (com.snapchat.android...)` file in your downloads folder.
 6. You should now see `New Patch`  
-7. Press the `Integrated` option
-8. Press `Embed Modules`
-9. Press the `Select an installed app` option
-10. Find and press `SE Extended`
-11. Press the bigger `✓` button
-12. Press `Start Patch`
-13. Once `LSPatch` has patched snapchat, Open your main files app
-14. Go into the folder named `Patched Apks`
-15. Press the newly patched snapchat Apk file
-16. Press `Install`
-</details>
+7. Press the `Local` option
+8. Press `Start Patch`
+9. Now Head over to your `Patched Apks` folder (you should now see com.snapchat.android..-lspacthed.apk)
+10. Tap & Install the `Patched APK file`
+11. You are now all set up, please follow the `Login (Anti Detection) Guide`
+
+### Login Guide (Anti Detection)
+To Login into Snapchat there are a few steps required to successfully bypass detection's, follow each step carefully
+1. Open `NPatch`
+2. Press the `Manage` page
+3. Press Snapchat (it should say `Local`)
+4. Press `Module` Scope 
+5. Make Sure `SE Extended` is not ticked
+6. Open `Snapchat` then close `Snapchat` (From recents apps too)
+7. Hold down on `Snapchat` then press (i) 
+8. You should now be in that `App info` page for snapchat 
+9. Press `Force Stop`
+10. Now open `Snapchat` & Login (Only When you have logged into snapchat follow step `11., 12., etc`)
+11. Open `NPatch` 
+12. Press the `Manage` page
+13. Press `Snapchat` (it should say `Local`)
+14. Press `Module` Scope 
+15. Make Sure `SE Extended` is `Ticked`
+16. Now `Force Stop` snapchat
+17. Done
