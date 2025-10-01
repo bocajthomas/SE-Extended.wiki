@@ -1,4 +1,3 @@
-# SE Extended | Changes Compared to SnapEnhance
 This fork introduces several new features, UI & UX improvements, and enhancements compared to the original repository. <br>
 
 ## New Features
