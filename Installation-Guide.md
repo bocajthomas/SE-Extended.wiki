@@ -52,17 +52,17 @@ To Login into Snapchat there are a few steps required to successfully bypass det
 1. Open `NPatch`
 2. Press the `Manage` page
 3. Press Snapchat (it should say `Local`)
-4. Press `Module` Scope 
-5. Make Sure `SE Extended` is not ticked
+4. Press `Module Scope` 
+5. Make Sure `SE Extended` is not `Ticked`
 6. Open `Snapchat` then close `Snapchat` (From recents apps too)
 7. Hold down on `Snapchat` then press (i) 
-8. You should now be in that `App info` page for snapchat 
+8. You should now be in `App info` page for `Snapchat` 
 9. Press `Force Stop`
 10. Now open `Snapchat` & Login (Only When you have logged into snapchat follow step `11., 12., etc`)
 11. Open `NPatch` 
 12. Press the `Manage` page
 13. Press `Snapchat` (it should say `Local`)
-14. Press `Module` Scope 
+14. Press `Module Scope` 
 15. Make Sure `SE Extended` is `Ticked`
 16. Now `Force Stop` snapchat
-17. Done
+17. Done, Read [Cant Add, Remove, Block Friends | Manage Music | Change Names](https://github.com/bocajthomas/SE-Extended/wiki/Troubleshooting/#cant-add-remove-block-friends--manage-music--change-names) for the fix
