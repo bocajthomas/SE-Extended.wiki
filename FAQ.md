@@ -1,5 +1,3 @@
-# FAQ
-
 **1. Some Snapchat+ Features Don't Work**
 - Unfortunately, this is due to some features being server-sided. 
 
