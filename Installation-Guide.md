@@ -43,7 +43,7 @@
 6. You should now see `New Patch`  
 7. Press the `Local` option
 8. Press `Start Patch`
-9. Now Head over to your `Patched Apks` folder (you should now see com.snapchat.android..-lspacthed.apk)
+9. Now Head over to your `Patched Apks` folder (you should now see com.snapchat.android..-lspatched.apk)
 10. Tap & Install the `Patched APK file`
 11. You are now all set up, please follow the `Login (Anti Detection) Guide`
 
