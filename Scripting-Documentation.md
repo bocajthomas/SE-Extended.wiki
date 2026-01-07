@@ -1,6 +1,6 @@
 # SE Extended | Scripting Documentation
-This documentation talks through the additions and changes made to the scripting API
-Please always refure to the original documentation, [SnapEnhance/scripting-docs](https://github.com/SnapEnhance/scripting-docs)
+Here’s a breakdown of the additions and changes made to the SE Extended scripting API. <br/>
+This is meant to build on top of the [SnapEnhance/scripting-docs](https://github.com/SnapEnhance/scripting-docs), so make sure to check there for the standard API basics.
 
 
 ### New Script Header Fields
