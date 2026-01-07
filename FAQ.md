@@ -5,12 +5,10 @@
 - Open a Feature Request [here](https://github.com/bocajthomas/SE-Extended/issues/new?assignees=&labels=enhancement&projects=&template=feature_suggestion.yml&title=...).
 
 **3. Will Features Get You Banned**
-- Theres a very high chance you will get banned, So please use this module at your own risk, Features with a higher risk are marked with `⚠️ This feature may cause bans`.
+- Snapchat has started locking people out of their accounts due to module detections, but their are workarounds found on the [Installation-Guide](https://github.com/bocajthomas/SE-Extended/wiki/Installation-Guide#login-guide-anti-detection), Please use this module at your own risk!!
 
 **4. Can I Message The Developer**
 - Unfortunately No, We all have personal lives, If you have a question message the [Telegram Group](https://t.me/SE_Extended_Discussions).
 
 **5. I have a bug / Issue**
-- Check the [Troubleshooting Guide]()
->[!note]
->if there's no fixes in the guide,  Message the telegram group or open an issue [here]().
+- open an issue [here](https://github.com/bocajthomas/SE-Extended/issues/new?template=bug_report.yml).
