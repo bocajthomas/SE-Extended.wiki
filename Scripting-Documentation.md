@@ -1,6 +1,6 @@
 # SE Extended | Scripting Documentation
-Here’s a breakdown of the additions and changes made to the SE Extended scripting API. <br/>
-This is meant to build on top of the [SnapEnhance/scripting-docs](https://github.com/SnapEnhance/scripting-docs), so make sure to check there for the standard API basics.
+Here’s a breakdown of the additions and changes made to the SE Extended Scripting Engine. <br/>
+This is meant to build on top of the [SnapEnhance/scripting-docs](https://github.com/SnapEnhance/scripting-docs), so make sure to check there for the standard Scripting Engine basics.
 
 
 ### New Script Header Fields
