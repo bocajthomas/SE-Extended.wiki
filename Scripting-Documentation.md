@@ -6,8 +6,11 @@ This is meant to build on top of the [SnapEnhance/scripting-docs](https://github
 ### New Script Header Fields
 - `note`: Share important information about the script that users should know.
 - `notice`: Adds warnings about script behavior. Currently supports `unstable`, `ban_risk`, and `internal_behavior`.
-- `changelogUrl`: Share a script's changelog using a file URL. The `View Changelog` option is accessible via script actions.
-- `howToUseUrl`: Share a how to use guideline using a file URL. The `How To Use` option is accessible via script actions.
+- `changelogUrl`: Share a script's changelog using a file URL.
+- `howToUseUrl`: Share a how to use guideline using a file URL. 
+
+> [!NOTE]
+> Both `changelogUrl` & `howToUseUrl` option is accessible via script actions.
 
 Example:
 
