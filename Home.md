@@ -22,5 +22,5 @@ More detailed explanation of changes to this fork are provided [here](https://gi
 # FAQ 
 A full list of frequently asked questions are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/FAQ)
 
-## Scripting Documentation
+# Scripting Documentation
 The SE Extended Scripting Documentation can be found [here](https://github.com/bocajthomas/SE-Extended/wiki/Scripting-Documentation) 
