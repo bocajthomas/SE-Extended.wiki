@@ -42,7 +42,7 @@ Below are the UI & UX changes made to SE Extended and their reasons:
 **What Changed:** Script cards now shows the `author`, `version` as well as new additions `note` and `notice` <br>
 **Reason:** Provide users with a richer, more immediate understanding of the card's content at a glance <br>
 
-## Scripts 
+## Scripting Engine
 Changes to the SE Extended Scripting Engine can be found [here](https://github.com/bocajthomas/SE-Extended/wiki/Scripting-Documentation)
 
 For more details, join [t.me/SE_Extended_Discussions](https://t.me/SE_Extended_Discussions)
