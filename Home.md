@@ -12,15 +12,3 @@ SE Extended is organized into different tabs to manage various functionalities:
 * **Tasks:** This section helps you manage your downloaded snaps, stories or voice notes (if the feature is enabled). <br>
 * **Social:** Manage your friends and groups within the SE Extended interface (if applicable). <br>
 * **Scripts:** This tab allows you to manage scripts created by others or you. <br>
-
-# Installation Guides
-Various Installation Guides are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/Installation-Guide).
-
-# Changes Compared to SnapEnhance
-More detailed explanation of changes to this fork are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/Changes-Compared-to-SnapEnhance).
-
-# FAQ 
-A full list of frequently asked questions are provided [here](https://github.com/bocajthomas/SE-Extended/wiki/FAQ)
-
-# Scripting Documentation
-The SE Extended Scripting Documentation can be found [here](https://github.com/bocajthomas/SE-Extended/wiki/Scripting-Documentation) 
