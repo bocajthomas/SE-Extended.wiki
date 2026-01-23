@@ -35,7 +35,7 @@ This is due to the `Anti detection` methods added by upstream commits [rhunk/Sna
 13. Force Stop `Snapchat`, Then open `Snapchat`
 
 ## Fix "App Not Installed" (Conflicting Package Error)
-Written and submitted by [Feet Licker](https://t.me/LickinFeet)
+Written and submitted by [Feet Licker](https://github.com/jizzmaster420)
 
 This is caused by ether having snapchat on a work profile or you may have accidently clicked `Keep app data` when uninstalling snapchat
 
