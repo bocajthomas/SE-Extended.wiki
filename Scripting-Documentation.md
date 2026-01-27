@@ -7,7 +7,7 @@ This is meant to build on top of the [SnapEnhance/scripting-docs](https://github
 - `notice`: Adds warnings about script behavior. Currently supports `unstable`, `ban_risk`, and `internal_behavior`.
 - `changelogUrl`: Share a script's changelog using a file URL.
 - `howToUseUrl`: Share a how to use guideline using a file URL. 
-- `scriptCoverUrl`: Share an image URL to be used as the visual cover for the script's card, Its Recommended to use `1200px x 60px`
+- `scriptCoverUrl`: Share an image URL to be used as the visual cover for the script's card, Its Recommended to use `1200px x 600px`
 
 > [!NOTE]
 > Both `changelogUrl` & `howToUseUrl` option is accessible via script actions.
