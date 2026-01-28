@@ -42,6 +42,9 @@ Below are the UI & UX changes made to SE Extended and their reasons:
 **What Changed:**
 - `Disclaimer Statement` Page: Ensures users are aware of the risks and accept responsibility when using SE Extended<br>
 - `` Page: <br>
+- `` Page: <br>
+- `` Page: <br>
+- `` Page: <br>
 
 
 ### 3. Script Cards
