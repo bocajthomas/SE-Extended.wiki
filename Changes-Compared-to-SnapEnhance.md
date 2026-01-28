@@ -30,13 +30,19 @@ Below is a summary of each feature addition and its purpose:
 ## UI & UX Changes
 Below are the UI & UX changes made to SE Extended and their reasons:
 
+### 1. Redesign | Material 3 Expressive 
+**What Changed:** SE Extended now has been redesigned, following material 3 expressive<br> 
+**Reason:** Updated for a more modern look and feel. <br>
+
 ### 1. Rounded Icons
 **What Changed:** SE Extended now uses rounded material icons for most icons within the app. <br> 
 **Reason:** Updated for a more modern look and feel. <br>
 
-### 2. Settings | Actions
-**What Changed:** Added a `Disclaimer Statement` to actions. <br>
-**Reason:** Ensures users are aware of the risks and accept responsibility when using SE Extended. <br>
+### 2. SE Extended Settings
+**What Changed:**
+- `Disclaimer Statement` Page: Ensures users are aware of the risks and accept responsibility when using SE Extended<br>
+- `` Page: <br>
+
 
 ### 3. Script Cards
 **What Changed:** Script cards now shows the `author`, `version` as well as new additions `note` and `notice` <br>
